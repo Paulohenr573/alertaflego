@@ -1,0 +1,1 @@
+{"routes":[{"path":"/login","title":"Login"},{"path":"/","title":"Visão geral","private":true},{"path":"/eventos","title":"Eventos de tragada","private":true},{"path":"/categorias","title":"Categorias","private":true},{"path":"/consulta","title":"Consulta e regiões","private":true}]}
